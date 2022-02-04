@@ -2,6 +2,11 @@
 
 ## Meetings 1 - Wednesday, February 2 2022
 
+- Brainstormed and discussed project ideas
+- Decided with Market Buzz, a platform to look for housing
+- Listed potential core features (chat, purchase, posts, comment & review, creating user profile)
+- Listed potential tech stack (Frontend: React, Backend, Express, Cloud Provider: TBD)
+
 ## Meetings 2 (with TA) - Friday, February 4 2022
 
 ## Meetings 3 - Friday, February 4 2022
