@@ -1,6 +1,6 @@
-# Market Buzz
+# Fujiji
 
-Welcome to the market-buzz wiki!
+Welcome to the Fujiji wiki!
 
 [Insert project description here]
 
