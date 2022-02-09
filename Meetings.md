@@ -2,6 +2,8 @@
 
 ## Meetings 1 - Wednesday, February 2 2022
 
+- [ ] Add meetings length
+
 - Brainstormed and discussed project ideas
 - Decided with Market Buzz, a platform to look for housing
 - Listed potential core features (chat, purchase, posts, comment & review, creating user profile)
