@@ -2,6 +2,7 @@
 
 User Stories:
 - [As a Fujiji user, I want to be able to create a profile](https://github.com/devin-efendy/fujiji/issues/4)
+- [As a user, I want to edit my profile](https://github.com/devin-efendy/fujiji/issues/16)
 
 Milestone: Sprint 2
 
