@@ -13,6 +13,6 @@ Sellers can post an ad and choose to boost their ad by purchasing an extra fee. 
 | Name        | GitHub Username | Email |
 | ----------- | -----------     |--     |
 | Jishan Arora | jishanarora | aroraj@myumanitoba.ca |
-| Asifur Rahman | slash57 | rahmana2@myumanitoba.ca |
+| Asifur Rahman | asifrahman57 | rahmana2@myumanitoba.ca |
 | Wynona Goldiella | wynonagcc | goldielw@myumanitoba.ca |
 | Devin Efendy | devin-efendy | efendyd@myumanitoba.ca |
