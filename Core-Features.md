@@ -1,0 +1,15 @@
+# 1. Fujiji user profile/account
+
+User Stories:
+- [As a Fujiji user, I want to be able to create a profile](https://github.com/devin-efendy/fujiji/issues/4)
+
+# 2. Posting ad listings for funiture
+
+User Stories:
+- [As a seller, I want to post an ad listing](https://github.com/devin-efendy/fujiji/issues/5)
+- [As a buyer, I want to view ad listings](https://github.com/devin-efendy/fujiji/issues/5)
+
+# 3. Filtering/Cataloging/Sorting ad listings
+
+User Stories:
+- [As a user, I want to be able to filter and catalog ad listings](https://github.com/devin-efendy/fujiji/issues/20)
