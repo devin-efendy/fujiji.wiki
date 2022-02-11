@@ -1,1 +1,1 @@
-![Fujiji Block Diagram](https://github.com/devin-efendy/fujiji/tree/main/docs/fujiji-block-diagram.png)
+![Fujiji Block Diagram](https://github.com/devin-efendy/fujiji/blob/main/docs/fujiji-block-diagram.png)
