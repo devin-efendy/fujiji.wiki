@@ -19,3 +19,9 @@ User Stories:
 - [As a user, I want to be able to filter and catalog ad listings](https://github.com/devin-efendy/fujiji/issues/20)
 
 Milestone: Sprint 3
+
+# 4. Making a purchase
+
+# 5. Comments and reviews
+
+# 6. Chat between users
