@@ -50,7 +50,11 @@
 - Set up Azure pipeline
 
 ## Meeting 6 (with TA) - Friday, February 11 2022
-post-sprint evaluation
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.15am CST| 20m | - |
+
+- Post-sprint evaluation
 
 # Sprint 2
 
