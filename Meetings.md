@@ -58,6 +58,24 @@
 
 # Sprint 2
 
+## Meeting 1 - Wednesday, February 16 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|8.00pm CST| 2h | - |   
+
+- Finished up project presentation
+- Cleared up confusions for sprint 2
+
+## Meeting 2 - Wednesday, February 23 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|6.00pm CST| 2h | - |   
+
+- Finished up the class diagram
+- Discussed API endpoints
+
 # Sprint 3
 
 # Sprint 4
