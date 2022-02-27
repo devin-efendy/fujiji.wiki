@@ -76,6 +76,15 @@
 - Finished up the class diagram
 - Discussed API endpoints
 
+## Meeting 3 (with TA) - Friday, February 25 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.30am CST| 15m | - |   
+
+- Clarified Sprint 2 rubric
+- Shared current progress
+
 # Sprint 3
 
 # Sprint 4
