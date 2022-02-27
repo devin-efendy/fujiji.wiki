@@ -80,7 +80,7 @@
 
 | Time      | Length | Absence | 
 |-----------| -------| --------|
-|9.30am CST| 15m | - |   
+|9.20am CST| 15m | Asifur |   
 
 - Clarified Sprint 2 rubric
 - Shared current progress
