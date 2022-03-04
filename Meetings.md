@@ -85,6 +85,15 @@
 - Clarified Sprint 2 rubric
 - Shared current progress
 
+## Meeting 4 - Thursday, March 3 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.00pm CST| 1h |  |   
+
+- Discussed tests
+- Backend guidance
+
 # Sprint 3
 
 # Sprint 4
