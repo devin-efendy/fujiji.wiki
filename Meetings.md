@@ -91,7 +91,7 @@
 |-----------| -------| --------|
 |9.00pm CST| 1h | - |   
 
-- Discussed tests
+- Discussed test plan
 - Backend guidance
 
 # Sprint 3
