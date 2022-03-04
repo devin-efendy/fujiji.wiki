@@ -89,7 +89,7 @@
 
 | Time      | Length | Absence | 
 |-----------| -------| --------|
-|9.00pm CST| 1h |  |   
+|9.00pm CST| 1h | - |   
 
 - Discussed tests
 - Backend guidance
