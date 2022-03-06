@@ -21,7 +21,7 @@ User Stories:
 
 Milestone: Sprint 3
 
-# 4. Making a purchase
+# 4. Boost an advertisement
 
 # 5. Comments
 
