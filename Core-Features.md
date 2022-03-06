@@ -23,6 +23,6 @@ Milestone: Sprint 3
 
 # 4. Making a purchase
 
-# 5. Comments and reviews
+# 5. Comments
 
 # 6. Chat between users
