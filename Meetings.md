@@ -94,6 +94,14 @@
 - Discussed test plan
 - Backend guidance
 
+## Meeting 5 - Friday, March 4 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.00am CST| 20m | - |   
+
+- Clarified sprint 2 rubric
+
 # Sprint 3
 
 # Sprint 4
