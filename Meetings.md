@@ -94,7 +94,7 @@
 - Discussed test plan
 - Backend guidance
 
-## Meeting 5 - Friday, March 4 2022
+## Meeting 5 (with TA) - Friday, March 4 2022
 
 | Time      | Length | Absence | 
 |-----------| -------| --------|
