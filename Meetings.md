@@ -102,6 +102,24 @@
 
 - Clarified sprint 2 rubric
 
+## Meeting 6 - Sunday, March 6 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|3.00pm CST| 2h | - |   
+
+- Finalized test plan
+- Fixed class diagram
+
+## Meeting 7 - Thursday, March 10 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|5.30pm CST| 1h 30m | - |   
+
+- Identified bugs in the application
+- Prepared for the demo with the TA
+
 # Sprint 3
 
 # Sprint 4
