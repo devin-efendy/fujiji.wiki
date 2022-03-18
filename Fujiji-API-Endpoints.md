@@ -25,3 +25,12 @@
 | POST | /listing | create a new listing | Form: `title`, `condition`, `category`, `description`, `imageFile`, `price`, `userID`, `location` |
 | POST | /listing/[id] | update an existing listing with [id] | |
 | DELETE | /listing/[id] | delete an existing listing with [id] | |
+
+## CommentController
+
+| Methods | endpoint | Description | Parameters/Payload |
+| --- | ----------- | ----------- |----------- |
+| GET | /comment/:listing_id | get all the current comments under a listings with [listing_id] | |
+| POST | /comment/:listing_id | create a new comment under the listing with [listing_id] | Payload: `userID`, `comment` |
+| PUT | /comment/:comment_id | update an existing comment with [comment_id] | Payload: `userID`, `comment` |
+| DELETE | /comment/:comment_id | delete an existing comment with [comment_id] | Payload: `userID` |
