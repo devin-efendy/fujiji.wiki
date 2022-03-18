@@ -32,5 +32,5 @@
 | --- | ----------- | ----------- |----------- |
 | GET | /comment/:listing_id | get all the current comments under a listings with [listing_id] | |
 | POST | /comment/:listing_id | create a new comment under the listing with [listing_id] | Payload: `userID`, `comment` |
-| PUT | /comment/:comment_id | update an existing comment with [comment_id] | Payload: `userID`, `comment` |
-| DELETE | /comment/:comment_id | delete an existing comment with [comment_id] | Payload: `userID` |
+| PUT | /comment/:comment_id | update an existing comment with [comment_id] | Payload: `comment` |
+| DELETE | /comment/:comment_id | delete an existing comment with [comment_id] | |
