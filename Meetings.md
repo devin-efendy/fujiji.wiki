@@ -120,6 +120,48 @@
 - Identified bugs in the application
 - Prepared for the demo with the TA
 
+## Meeting 8 (with TA) - Friday, March 11 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.00am CST| 30m | - |   
+
+- Demo Sprint 2 completion to TA
+
 # Sprint 3
+
+## Meeting 1 - Thursday, March 17 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|7.00pm CST| 2h | - |   
+
+- Planned for Sprint 3
+
+## Meeting 2 (with TA) - Friday, March 25 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.00am CST| 15m | Devin, Jishan, Asifur |   
+
+- Clarified Sprint 3 rubric with the TA regarding code quality
+
+## Meeting 3 (with TA) - Friday, April 1 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|7.30pm CST| 30m | Jishan, Asifur |   
+
+- Told TA about our current progress for Sprint 3
+- Further clarifications about Sprint 3 rubric with the TA
+
+## Meeting 4 - Thursday, April 7 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|6.00pm CST| 1h | - |   
+
+- Prepared for Sprint 3 Demo
+- Making sure that all the features are working correctly in production
 
 # Sprint 4
