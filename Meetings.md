@@ -160,7 +160,7 @@
 
 | Time      | Length | Absence | 
 |-----------| -------| --------|
-|6.00pm CST| 1h | - |   
+|6.00pm CST| 2h | - |   
 
 - Prepared for Sprint 3 Demo
 - Making sure that all the features are working correctly in production
