@@ -137,6 +137,7 @@
 |7.00pm CST| 2h | - |   
 
 - Planned for Sprint 3
+- Core features to be done: Search/Filter and Comments
 
 ## Meeting 2 (with TA) - Friday, March 25 2022
 
