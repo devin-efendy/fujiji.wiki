@@ -164,4 +164,12 @@
 - Prepared for Sprint 3 Demo
 - Making sure that all the features are working correctly in production
 
+## Meeting 5 (with TA) - Friday, April 8 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.00am CST| 30m | - |   
+
+- Demo the project in production to TA
+
 # Sprint 4
