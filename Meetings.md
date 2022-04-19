@@ -174,3 +174,24 @@
 - Demo the project in production to TA
 
 # Sprint 4
+
+## Meeting 1 - Saturday, April 9 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|1.00pm CST| 3h| - |   
+
+- Discussed the implementation of additional features
+- Distributed tasks for Sprint 4
+
+## Meeting 2 (with TA) - Friday, April 15 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|9.00am CST| 30m | Jishan Arora |   
+
+- Asked for clarifications for Sprint 4 requirements
+- Decided to just implement single nested comment
+- Load testing is approved by the TA
+
+*TA: Ridham Shah
