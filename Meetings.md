@@ -194,4 +194,13 @@
 - Decided to just implement single nested comment
 - Load testing is approved by the TA
 
+## Meeting 3 - Thursday, April 21 2022
+
+| Time      | Length | Absence | 
+|-----------| -------| --------|
+|6.00pm CST| 3h | - |   
+
+- Prepared for demo to TA
+- Finished up Project Release Summary
+
 *TA: Ridham Shah
